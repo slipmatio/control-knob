@@ -22,7 +22,7 @@ importers:
         version: 26.6.5
       '@vitejs/plugin-vue':
         specifier: ^6.0.7
-        version: 6.0.8(vite@8.4.0(@types/node@26.6.5)(jiti@2.7.0))(vue@3.5.38(typescript@7.0.2))
+        version: 6.1.0(vite@8.4.0(@types/node@26.6.5)(jiti@2.7.0))(vue@3.5.38(typescript@7.0.2))
       '@vitest/eslint-plugin':
         specifier: ^1.6.19
         version: 1.6.20(eslint@10.16.0(jiti@2.7.0))(typescript@7.0.2)(vitest@5.1.0(@types/node@26.6.5)(happy-dom@21.0.1)(vite@8.4.0(@types/node@26.6.5)(jiti@2.7.0)))
@@ -568,6 +568,9 @@ packages:
   '@rolldown/pluginutils@1.0.1':
     resolution: {integrity: sha512-2j9bGt5Jh8hj+vPtgzPtl72j0yRxHAyumoo6TNfAjsLB04UtpSvPbPcDcBMxz7n+9CYB0c1GxQFxYRg2jimqGw==}
 
+  '@rolldown/pluginutils@1.1.1':
+    resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
+
   '@rollup/pluginutils@5.4.0':
     resolution: {integrity: sha512-MfPp06CjRLfXQ3wY0R8vJDYBy/MvVcc9OulEfR0B8Iv9ko+GCNaRZ+EpJYFl27LhKsZK0o420sYCRHCjfCgeUg==}
     engines: {node: '>=14.0.0'}
@@ -962,12 +965,12 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@vitejs/plugin-vue@6.0.8':
-    resolution: {integrity: sha512-0ZjgOg7oO6farnNGup7yvoM/YXZV84OZxHAwtflItNa/6zzQyVb5LNxyea3FEKEX2XlagIKzrlH7wwxkKgtiew==}
+  '@vitejs/plugin-vue@6.1.0':
+    resolution: {integrity: sha512-iRZJ4RVEnrQBIxfpJFFu5cJut0VN0ukptYXY7Vyl61z6F1p/r5Sfj2NxaJ3Y8eCPy3qurm2At9g4NN7kK++2fw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
-      vue: ^3.2.25
+      vue: ^3.2.25 || ^3.6.0-rc.15
 
   '@vitest/eslint-plugin@1.6.20':
     resolution: {integrity: sha512-xRwWHFG0Utp6hXtbGiWk4VdKXCGdExD8kbWrrmFEiG5dk8anOJ+vbWbeOa8EbkocKQRTsx7JAWETccZiBgFp/Q==}
@@ -2360,7 +2363,7 @@ snapshots:
   '@playwright/experimental-ct-vue@1.62.0(@types/node@26.6.5)(jiti@2.7.0)(vite@8.4.0(@types/node@26.6.5)(jiti@2.7.0))(vue@3.5.38(typescript@7.0.2))':
     dependencies:
       '@playwright/experimental-ct-core': 1.62.0(@types/node@26.6.5)(jiti@2.7.0)
-      '@vitejs/plugin-vue': 6.0.8(vite@8.4.0(@types/node@26.6.5)(jiti@2.7.0))(vue@3.5.38(typescript@7.0.2))
+      '@vitejs/plugin-vue': 6.1.0(vite@8.4.0(@types/node@26.6.5)(jiti@2.7.0))(vue@3.5.38(typescript@7.0.2))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitejs/devtools'
@@ -2432,6 +2435,8 @@ snapshots:
     optional: true
 
   '@rolldown/pluginutils@1.0.1': {}
+
+  '@rolldown/pluginutils@1.1.1': {}
 
   '@rollup/pluginutils@5.4.0':
     dependencies:
@@ -2793,9 +2798,9 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitejs/plugin-vue@6.0.8(vite@8.4.0(@types/node@26.6.5)(jiti@2.7.0))(vue@3.5.38(typescript@7.0.2))':
+  '@vitejs/plugin-vue@6.1.0(vite@8.4.0(@types/node@26.6.5)(jiti@2.7.0))(vue@3.5.38(typescript@7.0.2))':
     dependencies:
-      '@rolldown/pluginutils': 1.0.1
+      '@rolldown/pluginutils': 1.1.1
       vite: 8.4.0(@types/node@26.6.5)(jiti@2.7.0)
       vue: 3.5.38(typescript@7.0.2)
 
