@@ -31,7 +31,7 @@ importers:
         version: 10.2.0(eslint@10.17.0(jiti@2.7.0))(prettier@3.8.4)
       '@vue/eslint-config-typescript':
         specifier: ^14.8.0
-        version: 14.9.0(eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))(vue-eslint-parser@10.5.1(eslint@10.17.0(jiti@2.7.0))))(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2)
+        version: 14.9.0(eslint-plugin-vue@10.14.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))(vue-eslint-parser@10.5.1(eslint@10.17.0(jiti@2.7.0))))(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2)
       '@vue/test-utils':
         specifier: ^2.4.11
         version: 2.6.0(@vue/compiler-dom@3.5.38)(@vue/server-renderer@3.5.38(vue@3.5.38(typescript@7.1.2)))(vue@3.5.38(typescript@7.1.2))
@@ -43,7 +43,7 @@ importers:
         version: 1.98.0(oxlint@1.98.0)
       eslint-plugin-vue:
         specifier: ^10.9.2
-        version: 10.13.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))(vue-eslint-parser@10.5.1(eslint@10.17.0(jiti@2.7.0)))
+        version: 10.14.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))(vue-eslint-parser@10.5.1(eslint@10.17.0(jiti@2.7.0)))
       happy-dom:
         specifier: ^21.0.0
         version: 21.0.1
@@ -1245,14 +1245,14 @@ packages:
       eslint-config-prettier:
         optional: true
 
-  eslint-plugin-vue@10.13.0:
-    resolution: {integrity: sha512-6WJaRHDEhGw+aklA2byYXtlA4Nq6JpZXRfw9OZp8lSGDcNtWcQztNSmJk11/4WyoTj9qL2/gqNZMQPL9t1lbsA==}
+  eslint-plugin-vue@10.14.0:
+    resolution: {integrity: sha512-TrP66gJuQh9IBL0QN0xV7uL/joJJosPgwo4NV5unyL9cjIJObis65NB3uDy14R+jSdh+Eyz+BsConeJCyE3zjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       '@stylistic/eslint-plugin': ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0
       '@typescript-eslint/parser': ^7.0.0 || ^8.0.0
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-      vue-eslint-parser: ^10.4.2
+      vue-eslint-parser: ^10.5.1
     peerDependenciesMeta:
       '@stylistic/eslint-plugin':
         optional: true
@@ -2958,11 +2958,11 @@ snapshots:
     transitivePeerDependencies:
       - '@types/eslint'
 
-  '@vue/eslint-config-typescript@14.9.0(eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))(vue-eslint-parser@10.5.1(eslint@10.17.0(jiti@2.7.0))))(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2)':
+  '@vue/eslint-config-typescript@14.9.0(eslint-plugin-vue@10.14.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))(vue-eslint-parser@10.5.1(eslint@10.17.0(jiti@2.7.0))))(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2)':
     dependencies:
       '@typescript-eslint/utils': 8.62.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2)
       eslint: 10.17.0(jiti@2.7.0)
-      eslint-plugin-vue: 10.13.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))(vue-eslint-parser@10.5.1(eslint@10.17.0(jiti@2.7.0)))
+      eslint-plugin-vue: 10.14.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))(vue-eslint-parser@10.5.1(eslint@10.17.0(jiti@2.7.0)))
       fast-glob: 3.3.3
       typescript-eslint: 8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2)
       vue-eslint-parser: 10.4.1(eslint@10.17.0(jiti@2.7.0))
@@ -3130,7 +3130,7 @@ snapshots:
     optionalDependencies:
       eslint-config-prettier: 10.1.8(eslint@10.17.0(jiti@2.7.0))
 
-  eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))(vue-eslint-parser@10.5.1(eslint@10.17.0(jiti@2.7.0))):
+  eslint-plugin-vue@10.14.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0))(vue-eslint-parser@10.5.1(eslint@10.17.0(jiti@2.7.0))):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0(jiti@2.7.0))
       eslint: 10.17.0(jiti@2.7.0)
